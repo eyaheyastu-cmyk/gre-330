@@ -1,5 +1,5 @@
 // অধ্যায়ের মলাটের রং আর রেখাচিত্র (100×100)
-const HUE = ["#1d3f86", "#12603f", "#7a2358", "#8f4315", "#0c5f6b", "#4c3a92", "#5c5a12", "#95203a"];
+const HUE = ["#2f62e0", "#0f8f5a", "#cc3a7c", "#d9660f", "#0b8a9c", "#7549db", "#a37a00", "#d23c4c"];
 const ring = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}"/>`, P = d => `<path d="${d}"/>`, tx = (x, y, s, z = 26) => `<text x="${x}" y="${y}" style="font-size:${z}px">${s}</text>`;
 const ART = {
  number: P("M50 10L20 40M50 10L80 40M20 48L8 78M20 48L36 78") + ring(50, 10, 8) + ring(20, 44, 8) + ring(80, 44, 8) + ring(8, 84, 8) + ring(36, 84, 8),

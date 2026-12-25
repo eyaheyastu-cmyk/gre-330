@@ -6,4 +6,4 @@ Open `index.html`, or turn on GitHub Pages: Settings > Pages > Deploy from a bra
 
 Progress is saved in the browser. Use Settings > Backup to move it to another device.
 
-Book questions are not included. Each reader opens their own PDF in the app, and the file stays on their device.
+Book questions are not included. The owner opens a personal GRE-330.html file once, and it stays in that browser.
